@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: otCpByOKOaXXUEpXXcV4Lg
-! Diff-Path: ../patches/11/11-s-1795965001-3600.patch
+! Checksum: +Ne6DWOr4yKL3ObFAE6+5Q
+! Diff-Path: ../patches/11/11-s-1796055186-3600.patch
 ! Title: AdGuard Mobile Ads filter
 ! Description: Filter for all known mobile ad networks. Useful for mobile devices.
-! Version: 2.0.73.72
-! TimeUpdated: 2026-11-29T15:07:30+00:00
+! Version: 2.0.73.74
+! TimeUpdated: 2026-11-30T16:09:40+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -2484,6 +2484,9 @@ sp.manga.nicovideo.jp##div[style^="--ads-width:"]
 !
 ! SECTION: Regular rules
 !
+uwbadgers.com###mainHeaderWrapper > div.grid:has(> div.s-advert)
+nine.com.au##div[data-ad-target="header-ad-mobile"]:style(display: none !important;)
+nine.com.au##div[data-ad-target="page-container"]:style(margin-top: 64px !important;)
 winfuture.de##div[class^="mr-"]
 winfuture.de##div[data-wf-platz]
 winfuture.de##div[style="margin-bottom: 10px;"]:not([id],[class])
@@ -5544,7 +5547,6 @@ spankbang.party,spankbang.com##.lv_cm_int_no
 gameranbu.jp##div[style="min-height:270px;"]
 ff5ch.syoboi.jp##main > section > center
 geekhacker.ru##.geekh-stiky-at-mobile
-womanlife.online##.afc_popup
 outlookindia.com##.ad_unit
 twpkinfo.com##div[style^="height:50px;"]
 anime.eiga.com##.adBoxMid
