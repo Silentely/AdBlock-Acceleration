@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: cXXu5MRKFWwnULbuEVKf2Q
-! Diff-Path: ../patches/224/224-s-1796102042-3600.patch
+! Checksum: S1qUbmKdAJcnL1CB7qINiA
+! Diff-Path: ../patches/224/224-s-1796188382-3600.patch
 ! Title: AdGuard Chinese filter
 ! Description: EasyList China + AdGuard Chinese filter. Filter list that specifically removes ads on websites in Chinese language.
-! Version: 2.1.70.56
-! TimeUpdated: 2026-12-01T05:11:36+00:00
+! Version: 2.1.70.63
+! TimeUpdated: 2026-12-02T05:10:50+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -1156,6 +1156,8 @@ ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com###content_left > .r
 !
 ! NOTE: Specific rules
 !
+twmanga.com###dlsads
+twmanga.com###wfa-sticky-footer
 ||ddjzis.cn/sdk.min.js$3p
 amj30.com##.amj-ad-slot
 map.baidu.com###message-center-panel:has(> span.message-ad-tag)
@@ -1628,6 +1630,7 @@ news.qq.com###content-right div[class]:has(> h1:contains(热门应用))
 ||h1.azuimeh.top^
 ||hsvtdj.top^$all
 nodeseek.com###nsk-right-panel-container > div.category-list + div:not([class])
+hk.yahoo.com,tw.yahoo.com##section[data-widget-id] > ul > li[class^="List"]:has(> div[class^="Px"] > div[id^="taboola-"])
 hk.yahoo.com,tw.yahoo.com##aside > div[id^="module-adgroup"]
 hk.yahoo.com,tw.yahoo.com##aside > div[id^="module-sponsoredad"]
 hk.yahoo.com,tw.yahoo.com###fullbleed > div[data-content="廣告"]
@@ -3524,6 +3527,8 @@ $script,3p,denyallow=cdn.yinghuazy.xyz|rsc.cdn77.org|linkvertise.com|fastly.net|
 ! https://github.com/AdguardTeam/AdguardFilters/issues/7114
 !
 !+ NOT_OPTIMIZED
+yahoo.com##div[class*="bg-Ad"]
+!+ NOT_OPTIMIZED
 yahoo.com##div[data-content="廣告"]:not(#sda-MAST-iframe)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/109897
 !+ NOT_PLATFORM(ios, ext_android_cb)
@@ -5130,6 +5135,12 @@ newduba.cn###jq_youxi
 ||cnzz.trafficmanager.net^
 ||hash.trafficmanager.net^
 ||trafficmanager.net/o.js
+||a2qdbb2eoa.com^
+||5fth4fidc4.com^
+||5pziu06m3k.com^
+||yxgpywaskxbogz.com^
+||multinomial25.com^
+||jp3a3a6nzf.com^
 ||9gq160veo.com^
 ||multiply06.com^
 ||aqu61vxb4.com^
@@ -5137,6 +5148,10 @@ newduba.cn###jq_youxi
 ||shkxmeeweunguz.com^
 ||fnrx51ueo.com^
 ||ykevhhz9x.com^
+||i82jic36v.com^
+||6x0gmnmz4.com^
+||7hls4nizt.com^
+||fly0g99vw.com^
 ||operator65.com^
 ||rfi50ystf0.com^
 ||58nr3b795t.com^
@@ -13918,6 +13933,7 @@ meijutt.*/js/pcjs/
 ||jgwxs.com/images/sim.
 ||dalao.net/lunbo/lbgj.
 ||dalao.net/ggcj/ads.
+||qvpublish.com/imp.
 159i.net##.a3
 mousetester.cn##.sb
 mousetester.cn##.promos
