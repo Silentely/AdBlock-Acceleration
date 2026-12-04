@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: x5yIokFw+oKbzrkDLlsXNQ
-! Diff-Path: ../patches/11/11-s-1796278757-3600.patch
+! Checksum: J+5qKTmRjhBD/IYOorBAAA
+! Diff-Path: ../patches/11/11-s-1796368348-3600.patch
 ! Title: AdGuard Mobile Ads filter
 ! Description: Filter for all known mobile ad networks. Useful for mobile devices.
-! Version: 2.0.73.83
-! TimeUpdated: 2026-12-03T06:16:39+00:00
+! Version: 2.0.73.86
+! TimeUpdated: 2026-12-04T07:09:17+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -1243,8 +1243,7 @@ turbopages.org##.page__result > div[class*="type_native"]
 ##.b-mobile-spots
 ###ad_inview_area
 ! Tegna Inc.
-##body > div.page[data-ux-tracking-url^="https://abtesting.tegnadigital.com/"] > .page__top > .universal-ad
-##body > div.page[data-kochava-app-guid^="kotegna-web-prod-"] > .page__top > .universal-ad
+##.page__top > div.universal-ad
 ! Sinclair, Inc
 ##div[class^="MidArticleAdUnit_mobile_"]
 ##div[class^="PrimisMidArticleAdUnit_mobile_"]
@@ -2297,8 +2296,6 @@ m.veporn.net#@#.advertisment
 m.veporn.net#@##topAds
 ! https://forum.adguard.com/index.php?threads/16893/
 @@||g.doubleclick.net/gpt/pubads_impl_$script,domain=ukr.net
-! https://github.com/AdguardTeam/AdguardFilters/issues/3492
-@@||b.marfeel.com/statics/marfeel/gardac.js$domain=applesencia.com
 ! https://github.com/AdguardTeam/AdguardFilters/issues/3451
 @@||forums.windowscentral.com^$script,~3p
 ! https://github.com/AdguardTeam/AdguardFilters/issues/3310
@@ -2451,6 +2448,8 @@ sp.manga.nicovideo.jp##div[style^="--ads-width:"]
 !
 ! SECTION: Regular rules
 !
+fitbook.de###banner_btf
+xnxx-ru.com###site-nav > a[target="_blank"]
 momon-ga.com##div[id^="vx_area_"]
 nv.ua##.mobile-top-branding
 u.gg##.content-side-padding > div.mt-4:has(> div.flex > div > a[href^="/plus?utm_source"])
@@ -2910,6 +2909,7 @@ pchome.megatime.com.tw##center[style="border-bottom:1px #d3d3d3 solid;"]
 hotokami.jp##.spots__main > div.block:has(> div.flex > div[onclick^="gtag"] > a[href*="utm_campaign"])
 techblog.gr##div[class^="single-mobile-billboard"]
 smartapps.baidu.com##.mount-fc-promo-wrapper
+||staff.livedoor.blog/pickup-card$script
 ||staff.livedoor.blog/slot-fallback$script
 keiba-umanami.com,2chblog.jp,blog.jp,blog.livedoor.jp,bloggeek.jp,blogism.jp,blogo.jp,blogstation.jp,blogto.jp,cafeblog.jp,corpblog.jp,diary.to,doorblog.jp,dreamlog.jp,gger.jp,golog.jp,ldblog.jp,liblo.jp,livedoor.biz,livedoor.blog,myjournal.jp,mynikki.jp,officeblog.jp,officialblog.jp,publog.jp,storeblog.jp,teamblog.jp,techblog.jp,weblog.to,xxxblog.jp,youblog.jp,mona-news.com##.slot-insert
 vocus.cc##.editor-content-block > div[style]:has(> #vocus_m_reading_parallax_middle)
@@ -3497,7 +3497,6 @@ op.gg###opgg-video
 sportskeeda.com##.stickyarticlead
 lastampa.it###editorial-Top
 webtekno.com##.sidebar-mosts__item__sponsor:not(#style_important)
-xsharings.com##.mobile-nav-tabs > a[target="_blank"]
 pons.com##.ad_topslot
 umanity.jp##.sp_big_banner_bottom
 spread-sports.jp##.article-header > p[style^="display: block; text-align: center; color"]
@@ -4005,7 +4004,6 @@ uploady.io###dlnk1
 schizophonic9-2.com##body > a[href^="https://"][href*="linksynergy.com/"]
 schizophonic9-2.com##body > a[href="https://amzn.to/3UQkNZ0"]
 schizophonic9-2.com##body > div.ad_footer ~ br
-kvue.com,newscentermaine.com,ktvb.com,9news.com,wusa9.com,krem.com,kare11.com,wzzm13.com,king5.com##.universal-ad
 pulzo.com##.connatix-spacer
 bloomberg.com##.adWrapper
 wired.com##.ad--footer
