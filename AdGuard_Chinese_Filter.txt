@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: FiHoc+monjwtQIelRS+0wQ
-! Diff-Path: ../patches/224/224-s-1796818652-3600.patch
+! Checksum: /cw9hLnCefMD0HJOahtYPQ
+! Diff-Path: ../patches/224/224-s-1796911967-3600.patch
 ! Title: AdGuard Chinese filter
 ! Description: EasyList China + AdGuard Chinese filter. Filter list that specifically removes ads on websites in Chinese language.
-! Version: 2.1.71.13
-! TimeUpdated: 2026-12-09T12:14:06+00:00
+! Version: 2.1.71.15
+! TimeUpdated: 2026-12-10T14:11:33+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -1111,6 +1111,10 @@ ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com###content_left > .r
 !
 ! NOTE: Specific rules
 !
+x6d.com##.index-wz-ad
+x6d.com##.index-top-ad
+x6d.com##.dad.addd
+x6d.com##li:has(> a[rel~="sponsored"])
 ||wenshushu.cn/ap/ad|
 rou.video##div.grid[style^="overflow-anchor:"]:has(> div[class][style="display:contents"] > a[href^="/api/hop/"])
 rou.video##div.grid[style^="overflow-anchor:"]:has(> div.min-w-0[style="overflow-anchor:"])
@@ -5105,6 +5109,9 @@ newduba.cn###jq_youxi
 ||610ci4yu5.com^
 ||08heb61d3.com^
 ||usv1go6q0.com^
+||smashing64.com^
+||gkhvwn.com^
+||9e09x6pgkh.com^
 ||7p03iazo3n.com^
 ||28bwhny67o.com^
 ||sticking09.com^
@@ -13975,6 +13982,8 @@ meijutt.*/js/pcjs/
 ||dalao.net/lunbo/lbgj.
 ||dalao.net/ggcj/ads.
 ||qvpublish.com/imp.
+||dell.com^$domain=kmh001.com
+||kmh001.com/images/ad/
 159i.net##.a3
 mousetester.cn##.sb
 mousetester.cn##.promos

@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: FlDV9UoZBjF8KzlBNrLF5g
-! Diff-Path: ../patches/11/11-s-1796814694-3600.patch
+! Checksum: lM9Te2RBGLQATx2H5fY1mw
+! Diff-Path: ../patches/11/11-s-1796915567-3600.patch
 ! Title: AdGuard Mobile Ads filter
 ! Description: Filter for all known mobile ad networks. Useful for mobile devices.
-! Version: 2.0.73.98
-! TimeUpdated: 2026-12-09T11:08:57+00:00
+! Version: 2.0.74.2
+! TimeUpdated: 2026-12-10T15:09:58+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -2449,6 +2449,10 @@ sp.manga.nicovideo.jp##div[style^="--ads-width:"]
 !
 ! SECTION: Regular rules
 !
+ilan.gov.tr##.banner-top-mobile
+naughtyrabbits.com##iframe[data-src^="//tsyndicate.com/"]
+fapgoat.com##.fgb-ticket
+lifeshift-inc.com###lstc-bar[aria-label="無料で試す"]
 m.yahoo.co.jp##div[id^="yads_all_"]
 bandaancha.eu##.adMbRcLw
 winfuture.de##.sx-k--anz
@@ -2458,7 +2462,7 @@ dailyshincho.jp###overlay_block
 hotosena.com##div[id^="profitx-fixed-bottom-"]
 fitbook.de###banner_btf
 xnxx-ru.com###site-nav > a[target="_blank"]
-momon-ga.la##div[id^="vx_area_"]
+nyahentai.*,momon-ga.la##div[id^="vx_area_"]
 nv.ua##.mobile-top-branding
 u.gg##.content-side-padding > div.mt-4:has(> div.flex > div > a[href^="/plus?utm_source"])
 famitsu.com##div[class*="_container"][class$="_normal"]:has(> div[class$="_banner"])
@@ -3452,7 +3456,7 @@ jaxon.gg##span.pointer[data-code]
 jaxon.gg##.col-xl-4:has(> div > span.pointer[data-code])
 mtgsalvation.com##.post-mobile-ad
 clickpetroleoegas.com.br##.cpg-pub
-hpjav.in,book18.fans,nyahentai.*,asmr18.fans,jav.direct,openload.mov,doujinantena.top,javmix.tv##.home-h:has(+ div[style^="margin: -12px -1"] > div[style^="max-width: 1"][style*="height"][style*="margin: 0 auto"])
+hpjav.in,book18.fans,nyahentai.*,asmr18.fans,jav.direct,openload.mov,doujinantena.net,doujinantena.top,javmix.tv##.home-h:has(+ div[style^="margin: -12px -1"] > div[style^="max-width: 1"][style*="height"][style*="margin: 0 auto"])
 wear.jp##.xl\:block + div.bg-gray-200.py-\[10px\]
 tarnkappe.info##.mobile-only:has(> .interscroller-wrapper:only-child)
 gallery.123telugu.com##.mobile-only-ad
@@ -5499,8 +5503,8 @@ blogterest.net###glkab
 the-sun.com##.amp-adv-wrapper
 bookmaker-ratings.ru##.branding-top-wrapper
 washingtonpost.com##.tableAd1
-hdporner.me,rahaporn.com,wankzone.com,pornmk.com,myhentai.us,taboovideosx.com,fxpornhd.com,thevoyeurmania.com,pornolatinox.com,fistingplanet.com##.happy-related-videos-mobile
-hdporner.me,yespornhd.com,rahaporn.com,wankzone.com,pornbuz.com,sxyland.com,pornmk.com,myhentai.us,taboovideosx.com,fxpornhd.com,thevoyeurmania.com,pornolatinox.com,familyxxxhd.com,erotic-hentai.com,villagesexvideos.com,xxxvideoindian2.com,fistingplanet.com##.happy-footer-mobile
+lustfaps.com,hdporner.me,rahaporn.com,wankzone.com,pornmk.com,myhentai.us,taboovideosx.com,fxpornhd.com,thevoyeurmania.com,pornolatinox.com,fistingplanet.com##.happy-related-videos-mobile
+naughtyrabbits.com,lustfaps.com,hdporner.me,yespornhd.com,rahaporn.com,wankzone.com,pornbuz.com,sxyland.com,pornmk.com,myhentai.us,taboovideosx.com,fxpornhd.com,thevoyeurmania.com,pornolatinox.com,familyxxxhd.com,erotic-hentai.com,villagesexvideos.com,xxxvideoindian2.com,fistingplanet.com##.happy-footer-mobile
 manmamiya.work,teamfruit.net,memo.wiki,cloudremix.net,playerrealms.com,girasaba.net,ds2.uk,noracat.info,kanamc.f5.si,tamaserver.com,softwarepark.f5.si,mikage.click,kze.network,mediacourant.nl,coinwarz.com##div[id^="ad"]
 pornpapa.com##.mobile-device
 maximum.ru,rusradio.ru,dfm.ru##.advertising-mobile-popup-overlay
@@ -8142,7 +8146,7 @@ nordbayern.de##div[id*="-mobile-ad-"]
 m.ynet.co.il##div[id^="GoogleAdStrip"]
 xda-developers.com##div[id^="edit"][class="postbit-wrapper "] > div[style="margin:10px 0;min-height:250px;max-height:250px;overflow:hidden;"]
 piluli.ru##div[id^="medads_banner"]
-doujinantena.top##div[style*="width: 300px; height: 250px;"]
+doujinantena.net,doujinantena.top##div[style*="width: 300px; height: 250px;"]
 sports.ru##iframe[src^="http://www.sports.ru/desktop/special"]
 livestrong.com##section[class*="js-mobile_adsense"]
 pornhd.com##ul.thumbs.inside-row > li:not([data-thumbindexes])
@@ -8957,6 +8961,7 @@ adguard.info,adguard.com,adguard.app##.hello_from_adguard_mobile
 ! Solving problems: problematic apps must be excluded by adding `~package_name` to these rules.
 !                   The most of excluded apps - browsers. They should not be matched.
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/249301
 ! https://github.com/AdguardTeam/AdguardFilters/issues/248446
 ||adimage.bwton.com^
 ||adwangmail.com^
