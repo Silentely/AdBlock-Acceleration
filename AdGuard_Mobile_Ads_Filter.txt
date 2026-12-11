@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: lM9Te2RBGLQATx2H5fY1mw
-! Diff-Path: ../patches/11/11-s-1796915567-3600.patch
+! Checksum: mjaySLfLnp5FaVcp06dqDw
+! Diff-Path: ../patches/11/11-s-1796929909-3600.patch
 ! Title: AdGuard Mobile Ads filter
 ! Description: Filter for all known mobile ad networks. Useful for mobile devices.
-! Version: 2.0.74.2
-! TimeUpdated: 2026-12-10T15:09:58+00:00
+! Version: 2.0.74.3
+! TimeUpdated: 2026-12-10T19:09:13+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -2449,6 +2449,8 @@ sp.manga.nicovideo.jp##div[style^="--ads-width:"]
 !
 ! SECTION: Regular rules
 !
+muchohentai.com###content > div.type-post > div[style="display: inline-block !important;"]:remove()
+||muchohentai.com/spicy-box.gif
 ilan.gov.tr##.banner-top-mobile
 naughtyrabbits.com##iframe[data-src^="//tsyndicate.com/"]
 fapgoat.com##.fgb-ticket
