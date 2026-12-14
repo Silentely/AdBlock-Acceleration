@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: cPtepENHb09LZb0dIEVyMQ
-! Diff-Path: ../patches/224/224-s-1797178336-3600.patch
+! Checksum: do5i2L6kbMSeIkLaONyktQ
+! Diff-Path: ../patches/224/224-s-1797239799-3600.patch
 ! Title: AdGuard Chinese filter
 ! Description: EasyList China + AdGuard Chinese filter. Filter list that specifically removes ads on websites in Chinese language.
-! Version: 2.1.71.28
-! TimeUpdated: 2026-12-13T16:10:47+00:00
+! Version: 2.1.71.34
+! TimeUpdated: 2026-12-14T09:14:18+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -260,7 +260,7 @@
 !
 ! https://github.com/AdguardTeam/AdguardFilters/issues/247356
 ! https://github.com/AdguardTeam/AdguardFilters/issues/245318
-xchina.co##div[data-block-overlay]
+xchina.co,xchina01.com##div[data-block-overlay]
 ! https://github.com/AdguardTeam/AdguardFilters/issues/234769
 soft8ware.com##+js(no-setTimeout-if, triggerAdBlockModal)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/233129
@@ -1110,6 +1110,11 @@ ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com###content_left > .r
 !
 ! NOTE: Specific rules
 !
+china.co,xchina01.com##div[id^="core-zone-"]
+xchina01.com##body > div[class$="-root"]
+xchina01.com##body > div[class^="z-"]
+xchina.co,xchina01.com##div.ph:has(> a[rel="nofollow noopener sponsored"])
+xchina01.com##+js(set-constant, __ad_free, true)
 x6d.com##.index-wz-ad
 x6d.com##.index-top-ad
 x6d.com##.dad.addd
@@ -5099,6 +5104,10 @@ newduba.cn###jq_youxi
 ||cnzz.trafficmanager.net^
 ||hash.trafficmanager.net^
 ||trafficmanager.net/o.js
+||dzpk40da28.com^
+||40c0tbqi5f.com^
+||06t61ogyqt.com^
+||nduvmxrh.com^
 ||xxrcueex1.com^
 ||e5er9tfyh.com^
 ||represent27.com^
@@ -5107,6 +5116,10 @@ newduba.cn###jq_youxi
 ||cfq892pkj.com^
 ||p7kgoxrho.com^
 ||ehkyqsuth.com^
+||3yj762zel0.com^
+||ii632z81q4.com^
+||reception88.com^
+||rrunion.com^$3p
 ||ycrzo5n1vj.com^
 ||restroom23.com^
 ||2q09zlupl7.com^
@@ -14004,6 +14017,7 @@ meijutt.*/js/pcjs/
 ||dell.com^$domain=kmh001.com
 ||kmh001.com/images/ad/
 159i.net##.a3
+91porna.com##.ssp-layout
 mousetester.cn##.sb
 mousetester.cn##.promos
 wenshushu.cn##.not-tree > .mer-item
