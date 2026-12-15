@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: KGQKWcXH+swUD4K0+X8OdA
-! Diff-Path: ../patches/11/11-s-1797233033-3600.patch
+! Checksum: gR1gnr9pIPzlFJIbH+8WJg
+! Diff-Path: ../patches/11/11-s-1797264887-3600.patch
 ! Title: AdGuard Mobile Ads filter
 ! Description: Filter for all known mobile ad networks. Useful for mobile devices.
-! Version: 2.0.74.6
-! TimeUpdated: 2026-12-14T07:21:16+00:00
+! Version: 2.0.74.8
+! TimeUpdated: 2026-12-14T16:11:22+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -2449,6 +2449,7 @@ sp.manga.nicovideo.jp##div[style^="--ads-width:"]
 !
 ! SECTION: Regular rules
 !
+123telugu.com##.elementor-widget-html:has(> div[style^="width:"] > ins.adsbygoogle)
 milfnut-com.nproxy.org##+js(abort-current-script, document.querySelectorAll, superPOP)
 milfnut-com.nproxy.org##.rtsc-sponsored-card
 nullpoantenna.com,matomeantena.com##body > footer ~ div[class*="-"]:not([id]):has(> span[onclick])
@@ -2571,7 +2572,7 @@ russiatoday.ru##.sparrow-banner
 dengekionline.com##div[class$="_headerBannerForSp"]
 dengekionline.com##div[class$="_pickUpBannerForSp"]
 memo.wiki##div[style="width:300px; height:250px; "]
-erogamescape.dyndns.org##div[id^="mobile_ad_"]
+erogamescape.org##.mobile-ad-slot
 2dfan.com##.nexus-banner-ad
 jorudan.co.jp##a[id^="bnr_"]
 op.gg###pubg-m-leaderboard-top
