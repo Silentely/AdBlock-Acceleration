@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: lnPB2POr6lIfbJTZaGcI6w
-! Diff-Path: ../patches/11/11-s-1797347567-3600.patch
+! Checksum: 1Rcy/4HGw38nofTSyjb5gw
+! Diff-Path: ../patches/11/11-s-1797433863-3600.patch
 ! Title: AdGuard Mobile Ads filter
 ! Description: Filter for all known mobile ad networks. Useful for mobile devices.
-! Version: 2.0.74.12
-! TimeUpdated: 2026-12-15T15:10:03+00:00
+! Version: 2.0.74.16
+! TimeUpdated: 2026-12-16T15:07:59+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -2450,6 +2450,12 @@ sp.manga.nicovideo.jp##div[style^="--ads-width:"]
 !
 ! SECTION: Regular rules
 !
+goxfile.net##.ad-preview-slide
+daily.co.jp##iframe[id^="ad-"]
+kentei.ne.jp###sp_side_pub
+s.minkabu.jp###main div[class^="m"][class*="-"]:not([class*=" "]):has(> .ad)
+spread-sports.jp##div[data-as-slot-id]
+spread-sports.jp##.top-post-list > p[style]
 matomeantena.com###content-area ul.list-group > li:not([class="list-group-item"])
 gamewith.net##.home-tools_ad
 gamewith.net##.home-most-popular_ad
