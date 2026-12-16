@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: gR1gnr9pIPzlFJIbH+8WJg
-! Diff-Path: ../patches/11/11-s-1797264887-3600.patch
+! Checksum: lnPB2POr6lIfbJTZaGcI6w
+! Diff-Path: ../patches/11/11-s-1797347567-3600.patch
 ! Title: AdGuard Mobile Ads filter
 ! Description: Filter for all known mobile ad networks. Useful for mobile devices.
-! Version: 2.0.74.8
-! TimeUpdated: 2026-12-14T16:11:22+00:00
+! Version: 2.0.74.12
+! TimeUpdated: 2026-12-15T15:10:03+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -166,6 +166,7 @@
 !
 !NOTE: Regular rules
 !
+||promo.psvgamestudio.com^
 ||otidapi.com^
 ||advertising.amazon.dev^
 ||asttoxa.ru^
@@ -2449,6 +2450,9 @@ sp.manga.nicovideo.jp##div[style^="--ads-width:"]
 !
 ! SECTION: Regular rules
 !
+matomeantena.com###content-area ul.list-group > li:not([class="list-group-item"])
+gamewith.net##.home-tools_ad
+gamewith.net##.home-most-popular_ad
 123telugu.com##.elementor-widget-html:has(> div[style^="width:"] > ins.adsbygoogle)
 milfnut-com.nproxy.org##+js(abort-current-script, document.querySelectorAll, superPOP)
 milfnut-com.nproxy.org##.rtsc-sponsored-card
@@ -3806,9 +3810,9 @@ maquia.hpplus.jp##.SP_inarticle
 m.tub5exer.com##.info-holder > center
 m.tub5exer.com##.advertising
 pepper.pl##div[class*="hide--fromW"] > .flex:has(> .ad--bg)
-promodescuentos.com,pepper.com,pepper.pl,mydealz.de##.js-threadList > .hide--fromW3
-promodescuentos.com,pepper.com,pepper.pl,mydealz.de##.js-threadList > div > .box--contents > .aGrid:has(> div:is(.ad--bg, .slot--bg))
-promodescuentos.com,pepper.com,pepper.pl,mydealz.de##.js-threadList > div > .box--contents > .overflow--hidden:has(> div:is(.ad--bg, .slot--bg))
+hotukdeals.com,dealabs.com,preisjaeger.at,pepperdeals.se,promodescuentos.com,pepper.com,pepper.pl,mydealz.de##.js-threadList > .hide--fromW3
+hotukdeals.com,dealabs.com,preisjaeger.at,pepperdeals.se,promodescuentos.com,pepper.com,pepper.pl,mydealz.de##.js-threadList > div > .box--contents .aGrid:has(> div:is(.ad--bg, .slot--bg))
+hotukdeals.com,dealabs.com,preisjaeger.at,pepperdeals.se,promodescuentos.com,pepper.com,pepper.pl,mydealz.de##.js-threadList > div > .box--contents > .overflow--hidden:has(> div:is(.ad--bg, .slot--bg))
 m.humoruniv.com##.bg0:has(div > img[height="200"][width="300"])
 m.humoruniv.com###pnut_ad_bottom
 m.humoruniv.com##div[style="min-height:100px;"]
