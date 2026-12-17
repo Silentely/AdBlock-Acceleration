@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: 1Rcy/4HGw38nofTSyjb5gw
-! Diff-Path: ../patches/11/11-s-1797433863-3600.patch
+! Checksum: s14DydEKXWOc0JN7BHbTNA
+! Diff-Path: ../patches/11/11-s-1797505770-3600.patch
 ! Title: AdGuard Mobile Ads filter
 ! Description: Filter for all known mobile ad networks. Useful for mobile devices.
-! Version: 2.0.74.16
-! TimeUpdated: 2026-12-16T15:07:59+00:00
+! Version: 2.0.74.18
+! TimeUpdated: 2026-12-17T11:07:12+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -166,6 +166,8 @@
 !
 !NOTE: Regular rules
 !
+||meta.rtb.hurelax.com^
+||api.haobird.site^
 ||promo.psvgamestudio.com^
 ||otidapi.com^
 ||advertising.amazon.dev^
@@ -2450,6 +2452,8 @@ sp.manga.nicovideo.jp##div[style^="--ads-width:"]
 !
 ! SECTION: Regular rules
 !
+usatoday.com##.gnt_x__c.gnt_xmst
+ciberseguridad.blog##.ad-zone
 goxfile.net##.ad-preview-slide
 daily.co.jp##iframe[id^="ad-"]
 kentei.ne.jp###sp_side_pub
