@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: zIfCRgrkvukVK+IrirbLNA
-! Diff-Path: ../patches/224/224-s-1797570636-3600.patch
+! Checksum: UGOkQ1HtkbVfLIbJJ+EFPg
+! Diff-Path: ../patches/224/224-s-1797610318-3600.patch
 ! Title: AdGuard Chinese filter
 ! Description: EasyList China + AdGuard Chinese filter. Filter list that specifically removes ads on websites in Chinese language.
-! Version: 2.1.71.56
-! TimeUpdated: 2026-12-18T05:08:51+00:00
+! Version: 2.1.71.59
+! TimeUpdated: 2026-12-18T16:10:04+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -1212,12 +1212,6 @@ xfastest.com##div[class]:has(> div#xf728):not(#style_important)
 ||javlibrary.com/img/bnr*.gif
 ||javlibrary.com/js/b3nr*.js
 3dmgame.com##.downlwrap > div[style="width:274px;height:368px; overflow: hidden;float:right;position: relative;margin-top:  45px;"]
-.gif^$image,3p,domain=4hu.tv|g655p8.com|d44t95.com
-g655p8.com,d44t95.com,4hu.tv##div[class^="pg-v-sec-"]
-g655p8.com,d44t95.com,4hu.tv###__nuxt ~ div[data-tag]
-g655p8.com,d44t95.com,4hu.tv##+js(set-local-storage-item, /^__ad/, $remove$)
-g655p8.com,d44t95.com,4hu.tv##+js(set-constant, Object.prototype.getAd, noopFunc)
-g655p8.com,d44t95.com,4hu.tv##+js(no-setTimeout-if, getAd)
 ikanbot.com##+js(no-window-open-if, _blank)
 ||ikanbot.com/resources/common.js?v=$script
 huangguoai.com##.hg-ssp-slot
@@ -3269,6 +3263,16 @@ csdn.net###footerRightAds
 ||c.mipcdn.com/static/*/mip-ad/mip-ad.js
 ||mycodes.net/js/*.js
 !
+! 4hu.tv
+.gif^$image,3p,domain=4hu.tv|g655p8.com|d44t95.com|32y9de.com
+||portal.instruno.com/public3/json/a.json
+32y9de.com,g655p8.com,d44t95.com,4hu.tv##+js(set-local-storage-item, /^__ad/, $remove$)
+32y9de.com,g655p8.com,d44t95.com,4hu.tv##div[class^="pg-v-sec-"]
+32y9de.com,g655p8.com,d44t95.com,4hu.tv###__nuxt ~ div[data-tag]
+32y9de.com,g655p8.com,d44t95.com,4hu.tv##+js(set-local-storage-item, /^__ad/, $remove$)
+32y9de.com,g655p8.com,d44t95.com,4hu.tv##+js(set-constant, Object.prototype.getAd, noopFunc)
+32y9de.com,g655p8.com,d44t95.com,4hu.tv##+js(no-setTimeout-if, getAd)
+!
 ! banzhu* - - frequently changed domains
 ! https://github.com/AdguardTeam/AdguardFilters/issues/217907
 ||banzhu*.com/js/cdn.js$~3p
@@ -5121,6 +5125,8 @@ newduba.cn###jq_youxi
 ||v4xu4huain.com^
 ||wuq8jsvy8u.com^
 ||joxgcqnnao.icu^
+||v7d73e21yj.com^
+||ttqvocud.com^
 ||overnight22.com^
 ||cwi7dgpfj.com^
 ||vcbqs4tmw.com^
