@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: L7tEhxXfcJet9AUzWCWUGw
-! Diff-Path: ../patches/11/11-s-1797617585-3600.patch
+! Checksum: vVfUhdctHg1gF7hLu2/zSg
+! Diff-Path: ../patches/11/11-s-1797872938-3600.patch
 ! Title: AdGuard Mobile Ads filter
 ! Description: Filter for all known mobile ad networks. Useful for mobile devices.
-! Version: 2.0.74.25
-! TimeUpdated: 2026-12-18T18:10:36+00:00
+! Version: 2.0.74.27
+! TimeUpdated: 2026-12-21T17:07:09+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -2461,6 +2461,8 @@ sp.manga.nicovideo.jp##div[style^="--ads-width:"]
 !
 ! SECTION: Regular rules
 !
+||wikiwiki.jp/to/w/common/assets/dist/ad-insertion-
+kenbiya.com##.bnr_sp
 greatandhra.com##.mob-slot
 pixiv.net##div[class^="style_ranking-page_"] > div > div > div:has(> div[style] iframe[data-uid^="_r_"])
 stroyobzor.ua##.bnr-section
@@ -2482,6 +2484,7 @@ gamewith.net##.home-most-popular_ad
 123telugu.com##.elementor-widget-html:has(> div[style^="width:"] > ins.adsbygoogle)
 milfnut-com.nproxy.org##+js(abort-current-script, document.querySelectorAll, superPOP)
 milfnut-com.nproxy.org##.rtsc-sponsored-card
+nullpoantenna.com,matomeantena.com##li.list-group-item[data-visit-view]
 nullpoantenna.com,matomeantena.com##body > footer ~ div[class*="-"]:not([id]):has(> span[onclick])
 nullpoantenna.com,matomeantena.com##div[class*="-"]:not([id]):has(> a[href*="?"][target="_blank"][rel="nofollow noopener"][referrerpolicy="no-referrer"])
 muchohentai.com###content > div.type-post > div[style="display: inline-block !important;"]:remove()
