@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: jwCOrXdjW/DIurm7f0JUfQ
-! Diff-Path: ../patches/224/224-s-1798020622-3600.patch
+! Checksum: tXETXgURhrSRdDvoV7B/wQ
+! Diff-Path: ../patches/224/224-s-1798035128-3600.patch
 ! Title: AdGuard Chinese filter
 ! Description: EasyList China + AdGuard Chinese filter. Filter list that specifically removes ads on websites in Chinese language.
-! Version: 2.1.71.87
-! TimeUpdated: 2026-12-23T10:08:50+00:00
+! Version: 2.1.71.89
+! TimeUpdated: 2026-12-23T14:09:49+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -1115,6 +1115,7 @@ ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com###content_left > .r
 !
 ! NOTE: Specific rules
 !
+ifeng.com##div[class^="index_box_r_"] > div.clearfix > div[class^="index_center_box_"]:has(> div[class^="index_title_box_"] > a[href^="https://shop41119535.m.youzan.com/"])
 x6g.com##ul[role="tabpanel"] > li:has(> a[rel~="sponsored"])
 setn.com##+js(remove-node-text, script, GoogleADExecute)
 cars.tvbs.com.tw##div.min-h-\[250px\]:has(> div.tmadsdk-slot)
@@ -5126,6 +5127,9 @@ newduba.cn###jq_youxi
 ||w9ogmsbey.com^
 ||literate35.com^
 ||j5pqggnjc.com^
+||199taiirg.com^
+||vyjpuhny.com^
+||csagy26co.com^
 ||minimum75.com^
 ||muagcoqppa.com^
 ||if5m4go0d1.com^
