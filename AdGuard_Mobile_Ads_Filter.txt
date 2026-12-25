@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: 8eW+Kk2nzTgonNHC04Kvfg
-! Diff-Path: ../patches/11/11-s-1798175514-3600.patch
+! Checksum: VVf5pozENc+VFRI4+/A/Cg
+! Diff-Path: ../patches/11/11-s-1798218623-3600.patch
 ! Title: AdGuard Mobile Ads filter
 ! Description: Filter for all known mobile ad networks. Useful for mobile devices.
-! Version: 2.0.74.36
-! TimeUpdated: 2026-12-25T05:08:47+00:00
+! Version: 2.0.74.39
+! TimeUpdated: 2026-12-25T17:07:21+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -166,6 +166,25 @@
 !
 !NOTE: Regular rules
 !
+||acobt.tech^
+||adeeply.ru^
+||cizaa.tech^
+||companinons.site^
+||cpmmax.site^
+||d10sbd116h2zht.cloudfront.net^
+||deepads.ru^
+||hely.tech^
+||miskyc.tech^
+||okvmm.tech^
+||onegg.site^
+||pckqac.tech^
+||stamye.tech
+||successwe.site^
+||topnotchs.tech^
+||trk.appleads.ru^
+||zoly.tech^
+||zxphiz.tech^
+||service-ads-api.tver.jp^
 ||ads-sams.roocdn.com^
 ||ontontors.com^
 ||pavirobe.run^
@@ -1057,6 +1076,10 @@
 ||yllix.com^
 ||youmi.net^
 ||zedo.com^
+! BIGO Ads
+||ad-host-backup-asia.oss-ap-southeast-1.aliyuncs.com^
+||ad-host-backup-europe.oss-eu-central-1.aliyuncs.com^
+||ad-host-backup-america.oss-us-west-1.aliyuncs.com^
 !----- For HTTPS websites when HTTPS filtering is disabled ------
 ||n152adserv.com^
 ||smilered.com^
@@ -2463,6 +2486,10 @@ sp.manga.nicovideo.jp##div[style^="--ads-width:"]
 !
 ! SECTION: Regular rules
 !
+avito.ru##div[data-key^="embeddedAdvBanner"]
+avito.ru##div[data-marker="item-middle-blocks"] > div[class]:has(> div[class] > div[data-marker="salesBanner"])
+avito.ru##div[data-type="ads"]
+avito.ru##div[style^="padding: "]:has(> div[class] > div[data-code="ads_mob_low"])
 rambler.ru##body > div[class$="_root"] > div[class$="_preload"]
 rambler.ru##body > div[class$="_root"] > div:not([class*="_"]):has(> div[id^="capirs-"])
 voxalike.com##main.app-shell:style(grid-template-rows: 74px auto minmax(0,1fr) 0 !important;)
@@ -9001,6 +9028,8 @@ adguard.info,adguard.com,adguard.app##.hello_from_adguard_mobile
 ! Solving problems: problematic apps must be excluded by adding `~package_name` to these rules.
 !                   The most of excluded apps - browsers. They should not be matched.
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/248465
+||storage.yandexcloud.net/ad-host-config/
 ! https://github.com/AdguardTeam/AdguardFilters/issues/249301
 ! https://github.com/AdguardTeam/AdguardFilters/issues/248446
 ||adimage.bwton.com^
