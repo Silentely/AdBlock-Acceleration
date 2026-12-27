@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: WISAa6r9QFMiKVRqbkGNkA
-! Diff-Path: ../patches/224/224-s-1798287161-3600.patch
+! Checksum: UIurZefhDssHr4wzfQyC7A
+! Diff-Path: ../patches/224/224-s-1798359127-3600.patch
 ! Title: AdGuard Chinese filter
 ! Description: EasyList China + AdGuard Chinese filter. Filter list that specifically removes ads on websites in Chinese language.
-! Version: 2.1.72.7
-! TimeUpdated: 2026-12-26T12:10:48+00:00
+! Version: 2.1.72.10
+! TimeUpdated: 2026-12-27T08:10:42+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -4125,9 +4125,6 @@ bmvc2020-conference.com#@#div[id][style="width: 100%;"] > iframe[scrolling="no"]
 /ikanfan/b.js
 /ikanfan/i.js
 /images//ads/*
-/images/mobileads*.jpg
-/images/segucrwj*.gif
-/images/segucrwj*.jpg
 /images/ta1234.js
 /ina_ad_
 /index.php/Customize/list?params=
@@ -5077,7 +5074,6 @@ newduba.cn###jq_youxi
 ##a[href^="javascript:gl012"] + img
 ##a[id][href*="/?aff="]
 ##a[id][href*="/?register="]
-##a[onclick$="'clicked', 'ad');"]
 ##a[onclick*="open"] > img[src*=".dailygn.com/"]
 ##a[target="_blank"] > img.king
 ##a[target="_blank"] > img[src*=".ikstatic.cn"][style="width:100%;height:100%"]
@@ -5116,6 +5112,7 @@ newduba.cn###jq_youxi
 ##.banner-slot-wrap[style^="margin-top:8px;margin-bottom:"]
 ##.nav-link[name="temp_ad_adcontrol"]
 ###main #sad
+###wrapA .ad-banner
 ##a[href*="/122.51.121.126:"]
 ##a[href*="/137.220.194.105:"]
 ##a[href*="/137.220.194.123:"]
@@ -5127,6 +5124,12 @@ newduba.cn###jq_youxi
 ||cnzz.trafficmanager.net^
 ||hash.trafficmanager.net^
 ||trafficmanager.net/o.js
+||slm8e8bqh.com^
+||heqghz3kw.com^
+||historical18.com^
+||1kbo6pgdp.com^
+||u6gfrh3p5.com^
+||popailhncb.icu^
 ||hhv2yvch1v.com^
 ||95m7senopw.com^
 ||honeymoon25.com^
@@ -9934,10 +9937,6 @@ $3p,xhr,domain=subhd.tv|subhdtw.com|zzzzz688.com
 /images/*gamble$domain=tvboxnow.com
 /Images/ak47/*$domain=hanzify.net|hanzify.org
 /images/content/1436/*$domain=chineseinla.com
-/images/masha*.gif
-/images/masha*.png
-/images/sgcrwj*.gif
-/images/sgcrwj*.jpg
 /img/skin/*_bg.$domain=firefox.com.cn|firefoxchina.cn
 /img/skin/tao$domain=firefox.com.cn|firefoxchina.cn
 /jquery.modal.$domain=1909.me|8se.me
