@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: iMgZYFIHocua12sHE9RsOg
-! Diff-Path: ../patches/11/11-s-1798549879-3600.patch
+! Checksum: c6EWnX3xkQOuUoexWtqLgw
+! Diff-Path: ../patches/11/11-s-1798557073-3600.patch
 ! Title: AdGuard Mobile Ads filter
 ! Description: Filter for all known mobile ad networks. Useful for mobile devices.
-! Version: 2.0.74.43
-! TimeUpdated: 2026-12-29T13:08:56+00:00
+! Version: 2.0.74.44
+! TimeUpdated: 2026-12-29T15:08:40+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -166,6 +166,11 @@
 !
 !NOTE: Regular rules
 !
+||rtbai.com^
+||taxssp.com^
+||adx.frumdle.com^
+||ssp.taxsdk.com^
+||ssp.taxsdkgo.com^
 ||acobt.tech^
 ||adeeply.ru^
 ||cizaa.tech^
@@ -9028,6 +9033,7 @@ adguard.info,adguard.com,adguard.app##.hello_from_adguard_mobile
 ! Solving problems: problematic apps must be excluded by adding `~package_name` to these rules.
 !                   The most of excluded apps - browsers. They should not be matched.
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/250904
 ! https://github.com/AdguardTeam/AdguardFilters/issues/248465
 ||storage.yandexcloud.net/ad-host-config/
 ! https://github.com/AdguardTeam/AdguardFilters/issues/249301
