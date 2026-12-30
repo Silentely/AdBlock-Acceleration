@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: SS4z/aP9FO8itRzL6qubrg
-! Diff-Path: ../patches/224/224-s-1798596743-3600.patch
+! Checksum: 9dmLSt99spjUiG4OIQmOHA
+! Diff-Path: ../patches/224/224-s-1798621896-3600.patch
 ! Title: AdGuard Chinese filter
 ! Description: EasyList China + AdGuard Chinese filter. Filter list that specifically removes ads on websites in Chinese language.
-! Version: 2.1.72.27
-! TimeUpdated: 2026-12-30T02:11:02+00:00
+! Version: 2.1.72.29
+! TimeUpdated: 2026-12-30T09:09:50+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -1090,7 +1090,7 @@ caoporn.com##.container + #wrapper:not(.container)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/185771
 ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com###content_left > div.result[data-cost]:has(.c-row > a[target="_blank"] > span:contains(腾讯广告))
 ! https://github.com/AdguardTeam/AdguardFilters/issues/138396
-ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com###content_left > div:not([class]) > div[data-placeid]
+ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com###content_left > div > div[data-placeid]
 ! https://github.com/AdguardTeam/AdguardFilters/issues/88097
 ipv6.baidu.com,m.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com###results > div[class]:not(.result):not(.result-op):not(.sp-rslt-bar):not(.s-group-result):not(.hint-unsafe)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/44471
@@ -1115,6 +1115,7 @@ ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com###content_left > .r
 !
 ! NOTE: Specific rules
 !
+right.com.cn##body > #enshan_grid_wrap
 mikanani.me###an-list + div[style="margin-top: 10px; margin-bottom: -10px;"]
 mikanani.me##.yz-home__ad
 opendata.vip###mpFootAd
@@ -5130,6 +5131,9 @@ newduba.cn###jq_youxi
 ||uy2453txem.com^
 ||naqcghaj5w.com^
 ||roilesonuz.icu^
+||y5ey2l5686.com^
+||xmsv803b0q.com^
+||03stxs0k92.com^
 ||l83ag8vxw.com^
 ||fragrance96.com^
 ||p6p5ux6ki.com^
@@ -13810,6 +13814,7 @@ meijutt.*/js/pcjs/
 ||qvpublish.com/imp.
 ||dell.com^$domain=kmh001.com
 ||kmh001.com/images/ad/
+||huijiwiki.com/api/advertising/
 159i.net##.a3
 oursogo.com###wp > .none
 oursogo.com##.mn > .none
