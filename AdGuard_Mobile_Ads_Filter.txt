@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: bXE5ieL1JWS8He0lgAlRkA
-! Diff-Path: ../patches/11/11-s-1798607427-3600.patch
+! Checksum: Rnm6Ecz3Gg3D7lpP2NIE+A
+! Diff-Path: ../patches/11/11-s-1798701006-3600.patch
 ! Title: AdGuard Mobile Ads filter
 ! Description: Filter for all known mobile ad networks. Useful for mobile devices.
-! Version: 2.0.74.46
-! TimeUpdated: 2026-12-30T05:08:33+00:00
+! Version: 2.0.74.47
+! TimeUpdated: 2026-12-31T07:08:21+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -2491,6 +2491,13 @@ sp.manga.nicovideo.jp##div[style^="--ads-width:"]
 !
 ! SECTION: Regular rules
 !
+2chcopipe.com###article-contents > div[style="margin:0;padding:5px;font-size:12px;word-break: break-all;"]
+2chcopipe.com###pbp_ranking
+2chcopipe.com###category_ranking
+||staff.livedoor.blog/slot-fallback.js^
+vsnp.net##article > div[style="width: 300px; height: 250px;"]
+cherio199.blog.fc2.com##h3.footer_contents_group_title:has(+ .fc2footer_contents_box)
+cherio199.blog.fc2.com##.fc2footer_contents_box
 gadgetsnow.indiatimes.com##.atfbox
 gadgetsnow.indiatimes.com##div[data-articlemsid] ~ div:has(div[id^="carousel-div-gpt-ad"])
 goldennews.blog.jp###article-contents > div[style^="margin:"]:not([class]):has(a[href^="https://www.amazon.co.jp/"])
