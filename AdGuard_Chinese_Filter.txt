@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: Nn40ae2OcDopC+4p+t2MIA
-! Diff-Path: ../patches/224/224-s-1798801707-3600.patch
+! Checksum: Mdj39xcpqFaP3wn1SHmdEQ
+! Diff-Path: ../patches/224/224-s-1798819771-3600.patch
 ! Title: AdGuard Chinese filter
 ! Description: EasyList China + AdGuard Chinese filter. Filter list that specifically removes ads on websites in Chinese language.
-! Version: 2.1.72.39
-! TimeUpdated: 2027-01-01T11:07:27+00:00
+! Version: 2.1.72.42
+! TimeUpdated: 2027-01-01T16:08:31+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -5133,6 +5133,8 @@ newduba.cn###jq_youxi
 ||trafficmanager.net/o.js
 ||p86ynzme7.com^
 ||j7yfj0pn6.com^
+||5e0styd60.com^
+||jko6qst83.com^
 ||x9flmz1gp.com^
 ||mg2pevzr4.com^
 ||directory88.com^
@@ -13842,6 +13844,11 @@ meijutt.*/js/pcjs/
 ||kmh001.com/images/ad/
 ||huijiwiki.com/api/advertising/
 159i.net##.a3
+kdslife.com##.game-zone-ad
+kdslife.com##.sb-header-banner
+ping0.cc###adkright
+ping0.cc##.xfeles
+webkaka.com###adMatrixContainer
 oursogo.com###wp > .none
 oursogo.com##.mn > .none
 169bbs.com##.t_f > div[style="text-align:center;overflow:hidden;margin-bottom:10px;"]
@@ -14044,7 +14051,6 @@ mianhuatang520.com###addiv2
 iqiyi.com###adflash
 eol.cn###adfloat_l
 eol.cn###adfloat_r
-ping0.cc###adjright
 51live.com###adquality
 ahtv.cn,frdic.com,huasing.net,it168.com,qinbing.cn###ads
 nownews.com###ads-footer-bar
@@ -15968,7 +15974,7 @@ ifeng.com##.cont_bottom_YySmall
 u-car.com.tw##.contad
 dragon-guide.net##.container > .gutter:first-child
 zxzjtv.com##.container > .none
-supercloudsms.com##.container > a > img
+supercloudsms.com##.container > img
 ygdy8.cc##.container > a[href^="/"]
 vpsdx.com##.container-fluid > .gsfha3 > .gsfha3
 78dm.net##.container-fluid > a[href*=".taobao.com"]
@@ -15977,11 +15983,9 @@ live.bilibili.com##.container-wrapper[style="height:446px;min-width:1280px"]
 baidu.com##.container:has(> .bottom-section > .item_voice_room[data-yysid])
 laozuo.org##.container[style="margin-bottom: 3px;"]
 baidu.com##.container_frs:has(> .voice_room_card_frs[data-url*="yylive"])
-423down.com##.content > a
 www.wangjing.cn##.content > div[style*="980px;"]
 serengeseba.com##.content > li > a[href^="http"]
 ddxs.vip##.content > p > font[color="red"]
-423down.com##.content > p[style]
 sspai.com##.content hr:nth-last-child(-n+4) ~ p
 mamibuy.com.tw##.content-ad-spa
 baidu.com##.content-adv
@@ -16199,13 +16203,6 @@ huya.com##.end-ab-banner
 huya.com##.end-ab-wrap
 firefoxchina.cn##.engine-jokes
 hao123.com##.enter1
-423down.com##.entry > p > strong
-423down.com##.entry > p[align="center"]:first-child
-423down.com##.entry > p[style$="111"]
-423down.com##.entry > p[style="font-size: 20px;"]
-423down.com##.entry > p[style^="color:red"]
-423down.com##.entry > p[style^="font-size"] > a[href*="/go."]
-423down.com##.entry > strong > p
 hackhw.com##.entry-banner
 iplaysoft.com##.entry-content + div[style="margin:-10px 0 0 0;overflow:hidden"]
 ghxi.com##.entry-content > div[style^="position:"]
@@ -16875,7 +16872,6 @@ pcworks.cn##.md-show
 hk01.com##.md\:min-h-\[90px\]
 cnool.net##.meilai_box
 qq.com##.member_ads
-423down.com##.menu > .menu-item:nth-child(n+6)
 libaclub.com##.merchant-link
 52av.one##.message + center
 cnbeta.com.tw##.meta > .fr
@@ -17869,7 +17865,6 @@ doubibackup.com##.widgetRoller
 hackhw.com##.widget_content_b
 laoliublog.cn,ruyo.net,sixyin.com,winandmac.com,zhujiceping.com,zouaw.com##.widget_custom_html
 22vd.com##.widget_custom_html:last-child
-423down.com##.widget_d_banner
 ghxi.com##.widget_html_ad + div[style]
 tmioe.com##.widget_image_img
 jiayongluyou.com##.widget_image_myimg
@@ -17911,7 +17906,6 @@ sohu.com##.x-adv-pause-nonlinear-panel
 liaoxuefeng.com##.x-sponsor
 tongxiang.net##.x15sdv.display_3_3
 sina.cn##.xc_da
-ping0.cc##.xeeles
 bejson.com##.xf2-gg-left
 uuzzw.com##.xgtj-recom
 xinhuanet.com##.xhdf_moreAdv
@@ -17980,10 +17974,6 @@ wdzzz.com##.zz_nr
 114la.com##.sortItem:has(> dIV[class] > .FeedADClose)
 1point3acres.com##div[id^="portal_block"]:has(a[href*="fiverr.com"])
 2345.com##.pic:has(a[href^="http://g.wan."])
-423down.com##.post-related > ul > li:has(> a[href^="http"]:not([href*="423down."]))
-423down.com##li:has(> .info > .cat > a[rel="category tag"]:contains(推广))
-423down.com##li:has(> .item-thumb > .item-category:contains(推广))
-423down.com##li:has(> .pic[href^="http"]:not([href*="423down."]))
 sina.com.cn##:not(.BigPic) > a[href*="sax.sina.com.cn/click?"]
 iqiyi.com##:not(.qy-index-page) > div[id^="100000"]
 sogou.com##A[data-log*="PicAd"]
@@ -18121,7 +18111,6 @@ bjnews.com.cn##a[href*="/ads/"]
 freedidi.com##a[href*="/bittly.cc"]
 techug.com##a[href*="/eee.html"]
 galacg.me##a[href*="/game"]
-423down.com##a[href*="/go."] > img
 27ka.cn##a[href*="/go/"]
 dy2018.com,xiaopian.com##a[href*="/htmlcode/"]
 cableabc.com##a[href*="/img1/"]
@@ -18885,7 +18874,6 @@ yahoo.com##section[class^="Pos"][data-id="big-gemini"]
 sogou.com##div[class^="right-feedback"]:has(> .list-step-title:contains(网游))
 ~cbachina.sports.sohu.com,sohu.com##sohuadcode
 32r.com##span + p + div > dt
-423down.com##span > a > b
 bbs.my0511.com##span.smalltxt
 163.com##span[class^="gg"]
 gamebase.com.tw##span[id^="aid_"]
@@ -19199,7 +19187,6 @@ android-doc.com,apk.tw,chaojizhibo.net,chtoen.com,dizhishengcheng.com,doitwell.t
 @@||3d66.com/??*ad-
 @@||3dpchip.com^$generichide
 @@||3gmfw.cn/js/wap/8.js
-@@||423down.com^$generichide
 @@||4399sj.com^*/adview_pic_
 @@||4gtv.tv/4gtv/Data/GetAD.ashx
 @@||4horlover.com^$generichide
@@ -21256,9 +21243,9 @@ $script,3p,domain=torkitty.com|torkitty.net|torrentkitty.app|torrentkitty.asia|t
 torkitty.com,torrentkitty.app,torrentkitty.io,torrentkitty.lol,torrentkitty.net,torrentkitty.se,torrentkitty.tv##a[href*="/aff_"]
 !#u
 !#vikacg.com
-vikacg.cc,vikacg.com##a.w-full[data-ad-index]
-vikacg.com##a[href^="http"] > img[src*="/assets/moonlight/"]
-vikacg.com##div[role="link"] > img[src*="/assets/moonlight/"]
+vikacg.work,vikacg.com##a.w-full[data-ad-index]
+vikacg.work,vikacg.com##a[href^="http"] > img[src*="/assets/moonlight/"]
+vikacg.work,vikacg.com##div[role="link"] > img[src*="/assets/moonlight/"]
 !#webkaka.com
 webkaka.com##.pNavigateAd
 webkaka.com##.pTopTextAd
